@@ -86,7 +86,7 @@ I am consistently practicing TypeScript and updating this repository as I learn 
 
 ## 🤝 Connect With Me
 
-GitHub: [https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+GitHub: [https://github.com/priyansumuduli03-lang/](https://github.com/YOUR_USERNAME)
 
 ---
 
