@@ -3,6 +3,8 @@
 
 // export {};
 
-let userName :string = " Hello Mohit"
-console.log(userName);
+// let userName :string = " Hello Mohit"
+// console.log(userName);
+
+
 

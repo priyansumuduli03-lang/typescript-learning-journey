@@ -1,0 +1,14 @@
+declare let number: number;
+declare let age: number;
+declare let marks: number;
+declare let percentage: number;
+declare let temp: number;
+declare let dived: number;
+declare let divid2: number;
+declare let a: number;
+declare let b: number;
+declare let c: number;
+declare let d: number;
+declare let e: number;
+declare let n: number;
+declare function add(a: number, b: number): number;
